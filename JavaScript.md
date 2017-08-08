@@ -5,4 +5,4 @@
 - Boolean
 - Array
 - Object
-- [[my internal link-Data]]
+- [[Data|Data]]
